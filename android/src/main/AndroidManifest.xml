@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Approximate location is requested directly by the plugin. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Required for the Android 17+ system Location Button session grant. -->
+    <uses-permission android:name="android.permission.USE_LOCATION_BUTTON" />
+</manifest>
